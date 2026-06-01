@@ -1,0 +1,8 @@
+services:
+  janusgraph:
+    image: janusgraph/janusgraph:1.0.0
+    container_name: ted-janusgraph
+    ports:
+      - '8182:8182'
+    environment:
+      JANUS_PROPS_TEMPLATE: inmemory
